@@ -1,0 +1,38 @@
+/* 1. Navbar
+Element	Colour	Hex
+Navbar background	White	#FFFFFF
+Logo text	Blue	#5073BD
+Sign In text	Dark	#111827
+Bottom border	Light grey	#E5E7EB
+Get Started button	Blue	#3D84F4
+Button text	White	#FFFFFF
+2. Hero section
+Element	Colour	Hex
+Section background	White	#FFFFFF
+Badge background	Light blue	#EFF6FF
+Badge text	Blue	#5073BD
+Main heading	Blue	#3D84F4
+Collaborate text	Blue	#3D84F4
+Succeed text	Purple	#5050B8
+Description	Grey	#777777
+Primary button	Blue	#3D84F4
+Primary button text	White	#FFFFFF
+Secondary button	White	#FFFFFF
+Secondary button border	Light grey	#E5E7EB
+3. Features section
+Element	Colour	Hex
+Section background	White	#FFFFFF
+Section heading	Dark	#111827
+Subtitle	Grey	#777777
+Card background	White	#FFFFFF
+Card border	Light grey	#E5E7EB
+Card heading	Dark	#111827
+Card description	Grey	#777777
+4. Feature icon backgrounds
+Feature	Background
+AI Assistant	#E8F2FF
+Real-Time Messaging	#DCFCE6
+Gamified Rankings	#FEF9C3
+Events & Announcements	#F3E8FF
+Placement Tracking	#D1E2FA
+Campus Community	#FEE2E2 */

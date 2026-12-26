@@ -1,0 +1,26 @@
+.heading {
+    color: #5073BD;
+    border-bottom: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding-bottom: 12px;
+}
+.btn.Login {
+    --bs-btn-color: #000000;
+    --bs-btn-bg: #f3f4f6;
+    --bs-btn-border-color: #f3f4f6;
+}
+
+.btn.getStarted {
+    background-color: #3D84F4;
+    border-color: #3D84F4;
+    color: white;
+}
+.connect{
+  color: #3D84F4;
+}
+.collab{
+    color: #3D84F4;
+}
+.succeed{
+color:#5050B8;
+}
