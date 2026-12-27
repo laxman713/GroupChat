@@ -1,0 +1,14 @@
+.button{
+    width: 100%;
+}
+
+.email-cont{
+    border: 2px solid rgb(126, 223, 245);
+    border-radius: 50px;
+    margin-top: 100px;
+}
+.ipField {
+    outline: none;
+    border-color: rgb(54, 207, 207);
+    box-shadow: 0 0 5px rgba(19, 207, 207, 0.4);
+}

@@ -1,6 +1,16 @@
 import "../styles/Homepage.css";
+import { useNavigate } from "react-router-dom";
 
 function Homepage() {
+
+  const navigate = useNavigate();
+
+  function handleBtn(){
+    navigate("/signin");
+  }
+
+
+
   const features = [
     {
       icon: "👥",
@@ -37,8 +47,12 @@ function Homepage() {
         <h1 className="mb-0 fs-4">ConnectWithClosedones</h1>
 
         <div className="d-flex gap-2">
-          <button className="btn Login">Login</button>
-          <button className="btn px-3 getStarted">Get Started</button>
+          <button className="btn Login" onClick={handleBtn}>
+            Login
+          </button>
+          <button className="btn px-3 getStarted" onClick={handleBtn}>
+            Get Started
+          </button>
         </div>
       </div>
 
@@ -57,11 +71,13 @@ function Homepage() {
           </p>
 
           <div className="d-flex flex-column flex-sm-row gap-3 mt-3">
-            <button className="btn bg-primary text-white">
+            <button className="btn bg-primary text-white" onClick={handleBtn}>
               Start Your Journey
             </button>
 
-            <button className="btn bg-light text-dark">Sign In</button>
+            <button className="btn bg-light text-dark" onClick={handleBtn}>
+              Sign In
+            </button>
           </div>
         </div>
       </div>
