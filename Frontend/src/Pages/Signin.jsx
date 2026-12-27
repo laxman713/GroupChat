@@ -1,6 +1,11 @@
 import "../styles/signin.css";
+import { useNavigate } from "react-router-dom";
 
 function Signin() {
+  const navigate = useNavigate();
+  function handleBtn() {
+    navigate("/signup");
+  }
   return (
     <>
       <div className="container-fluid px-3 py-3 d-flex flex-column flex-md-row justify-content-center align-items-center gap-3 heading">
@@ -38,7 +43,7 @@ function Signin() {
             Submit
           </button>
 
-          <button type="submit" class="btn btn-light button mt-3 ">
+          <button type="submit" class="btn btn-light button mt-3 " onClick={handleBtn}>
             Signup
           </button>
         </form>
